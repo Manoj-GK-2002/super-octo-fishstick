@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manoj G K - Resume</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8f0 100%);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(120deg, #2c3e50, #1a365d);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .content {
+            display: flex;
+            padding: 0;
+        }
+        
+        .sidebar {
+            flex: 1;
+            background: #2c3e50;
+            color: white;
+            padding: 30px;
+        }
+        
+        .main-content {
+            flex: 2;
+            padding: 30px;
+        }
+        
+        section {
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #4a6491;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+        
+        .sidebar h2 {
+            color: white;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .experience-item, .education-item {
+            margin-bottom: 20px;
+        }
+        
+        .date {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+        
+        h3 {
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        
+        .sidebar h3 {
+            color: white;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .skill {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        ul {
+            list-style-type: none;
+        }
+        
+        li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        i {
+            margin-right: 10px;
+            width: 20px;
+            text-align: center;
+        }
+        
+        .progress-bar {
+            background: rgba(255, 255, 255, 0.2);
+            height: 6px;
+            border-radius: 3px;
+            margin-top: 5px;
+            overflow: hidden;
+        }
+        
+        .progress {
+            height: 100%;
+            background: white;
+        }
+        
+        .download-btn {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background: white;
+            color: #2c3e50;
+            padding: 12px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+        
+        .download-btn:hover {
+            background: #f5f5f5;
+            transform: translateY(-2px);
+        }
+        
+        .profile-summary {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #2c3e50;
+        }
+        
+        @media (max-width: 768px) {
+            .content {
+                flex-direction: column;
+            }
+            
+            header {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 2.2rem;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="https://i.pravatar.cc/150?img=52" alt="Manoj G K" class="profile-img">
+            <h1>MANOJ G K</h1>
+            <p class="title">MCA Student | Python Developer | AWS Cloud Practitioner</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Bangalore, India</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>manojgk0210@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+91 8618682628</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-globe"></i>
+                    <span>portfolio.manojgk.shop</span>
+                </div>
+            </div>
+        </header>
+        
+        <div class="content">
+            <aside class="sidebar">
+                <section>
+                    <h2>Skills</h2>
+                    <h3>Programming & Tools:</h3>
+                    <div class="skills">
+                        <div class="skill">Java</div>
+                        <div class="skill">Python</div>
+                        <div class="skill">AWS</div>
+                        <div class="skill">EC2</div>
+                        <div class="skill">S3</div>
+                        <div class="skill">VPC</div>
+                        <div class="skill">Git</div>
+                        <div class="skill">GitHub</div>
+                        <div class="skill">Docker</div>
+                        <div class="skill">Kubernetes</div>
+                        <div class="skill">Linux</div>
+                        <div class="skill">CI/CD</div>
+                        <div class="skill">Jenkins</div>
+                        <div class="skill">MySQL</div>
+                        <div class="skill">Flask</div>
+                        <div class="skill">Nginx</div>
+                    </div>
+                    
+                    <h3>Soft Skills:</h3>
+                    <div class="skills">
+                        <div class="skill">Problem-solving</div>
+                        <div class="skill">Teamwork</div>
+                        <div class="skill">Communication</div>
+                        <div class="skill">Time Management</div>
+                        <div class="skill">Attention to Detail</div>
+                        <div class="skill">Critical Thinking</div>
+                        <div class="skill">Self-Motivation</div>
+                        <div class="skill">Curiosity</div>
+                    </div>
+                </section>
+                
+                <section>
+                    <h2>Certifications</h2>
+                    <ul>
+                        <li><i class="fas fa-certificate"></i> AWS Certified Cloud Practitioner</li>
+                        <li><i class="fas fa-certificate"></i> Cisco Networking Basics</li>
+                        <li><i class="fas fa-certificate"></i> AWS Cloud Quest: Cloud Practitioner</li>
+                        <li><i class="fas fa-certificate"></i> SCALER - DBMS Excellence</li>
+                    </ul>
+                </section>
+                
+                <section>
+                    <h2>Volunteer</h2>
+                    <div class="experience-item">
+                        <h3>Visthar NGO – Bengaluru</h3>
+                        <p class="date">Jun 2025 – Present</p>
+                        <p>Contribute to eco-friendly initiatives by creating useful items from waste paper and supporting gardening activities.</p>
+                    </div>
+                </section>
+                
+                <a href="#" class="download-btn">
+                    <i class="fas fa-download"></i> Download Resume
+                </a>
+            </aside>
+            
+            <main class="main-content">
+                <section class="profile-summary">
+                    <h2>Profile Summary</h2>
+                    <p>Analytical and detail-oriented MCA student with hands-on experience in Python development, cloud deployment, and DevOps practices. Proficient in designing user-focused web applications, optimizing backend logic, and maintaining code quality. Adept at working with cloud platforms, automation tools, and collaborative workflows. Strong communicator with a passion for continuous learning, systems thinking, and delivering scalable solutions.</p>
+                </section>
+                
+                <section>
+                    <h2>Education</h2>
+                    <div class="education-item">
+                        <p class="date">November 2024 - Present</p>
+                        <h3>Master of Computer Application</h3>
+                        <p>NITTE Meenakshi Institute of Technology, Bangalore</p>
+                        <p>CGPA: 7.48</p>
+                    </div>
+                    
+                    <div class="education-item">
+                        <p class="date">June 2021 - August 2024</p>
+                        <h3>Bachelor of Computer Application</h3>
+                        <p>Don Bosco Degree College, Chitradurga</p>
+                        <p>CGPA: 8.07</p>
+                    </div>
+                </section>
+                
+                <section>
+                    <h2>Professional Experience</h2>
+                    <div class="experience-item">
+                        <h3>IT Quiz Web App</h3>
+                        <p class="date">GitHub | Live Site</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Built an interactive quiz platform using Flask and MySQL, engaging over 100 users within the first week</li>
+                            <li><i class="fas fa-check"></i> Configured and launched the application on AWS EC2 with Nginx and Gunicorn for high reliability</li>
+                            <li><i class="fas fa-check"></i> Set up Route 53 and SSL certificates to enhance domain routing and site security</li>
+                            <li><i class="fas fa-check"></i> Refined backend performance, reducing response latency by 40% through logic optimization</li>
+                            <li><i class="fas fa-check"></i> Integrated CI/CD pipelines using GitHub Actions and Jenkins for automated deployment and real-time debugging</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="experience-item">
+                        <h3>AWS VPC with Secure Web Application Deployment</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Designed and implemented a robust AWS VPC architecture spanning multiple Availability Zones with public and private subnets</li>
+                            <li><i class="fas fa-check"></i> Configured Internet Gateway, NAT Gateway, and Bastion Host for secure access and controlled traffic flow</li>
+                            <li><i class="fas fa-check"></i> Deployed a web application and database on EC2 instances in private subnets, ensuring isolation and security</li>
+                            <li><i class="fas fa-check"></i> Configured an Application Load Balancer (ALB) with target groups and security groups to provide high availability, scalability, and secure access</li>
+                            <li><i class="fas fa-check"></i> Integrated DNS records in Amazon Route 53 to enable access through a custom domain name</li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+</body>
+</html>
